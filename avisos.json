@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2026-06-bem-vindo",
+    "tipo": "info",
+    "titulo": "Bem-vindo ao novo app da Inforcenter! 🎉",
+    "mensagem": "Agora você consulta faturas, paga com PIX, testa sua velocidade e solicita desbloqueio direto pelo aplicativo.",
+    "cidades": [],
+    "exibirDe": "2026-06-12",
+    "exibirAte": "2026-08-31"
+  }
+]
